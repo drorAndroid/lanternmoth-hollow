@@ -1,0 +1,25 @@
+@font-face { font-family: "Alegreya"; src: url("Alegreya-Bold.ttf"); font-weight: 700; font-display: swap; }
+@font-face { font-family: "Alegreya Sans"; src: url("AlegreyaSans-Regular.ttf"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Alegreya Sans"; src: url("AlegreyaSans-Bold.ttf"); font-weight: 700; font-display: swap; }
+:root { --ink: #0b0f1e; --night: #141c33; --panel: #1c2644; --gold: #f2a93b; --cream: #ede3c8; --muted: #a9b0c8; }
+* { box-sizing: border-box; }
+html { background: var(--ink); }
+body {
+  margin: 0; min-height: 100vh; color: var(--cream);
+  font: 400 1.125rem/1.6 "Alegreya Sans", system-ui, sans-serif;
+  background: radial-gradient(ellipse at 50% -10%, #2a2550 0%, var(--night) 45%, var(--ink) 100%) fixed;
+}
+main { max-width: 42rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+header { text-align: center; margin-bottom: 2rem; }
+header a { color: inherit; text-decoration: none; }
+header img { width: 6rem; height: 6rem; border-radius: 1.4rem; box-shadow: 0 0 2.5rem rgba(242,169,59,.25); }
+h1, h2 { font-family: "Alegreya", Georgia, serif; font-weight: 700; color: var(--gold); line-height: 1.2; }
+h1 { font-size: 2.2rem; margin: .8rem 0 .3rem; }
+h2 { font-size: 1.35rem; margin: 2rem 0 .5rem; }
+.tag { color: var(--muted); margin: 0; }
+section { background: rgba(28,38,68,.7); border: 1px solid rgba(242,169,59,.25); border-radius: 1rem; padding: .5rem 1.5rem 1.25rem; margin: 1.25rem 0; }
+a { color: var(--gold); }
+nav { display: flex; gap: .75rem; justify-content: center; flex-wrap: wrap; margin-top: 1.25rem; }
+nav a { padding: .45rem 1rem; border: 1px solid rgba(242,169,59,.5); border-radius: 999px; text-decoration: none; }
+.banner { width: 100%; height: auto; border-radius: 1rem; display: block; }
+footer { text-align: center; color: var(--muted); font-size: .9rem; margin-top: 3rem; }
